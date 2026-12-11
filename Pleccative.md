@@ -1,4 +1,4 @@
-Hey, lets do the pleccative numbers $\mathbb{P}$!
+Hey, lets do the Pleccative numbers $\mathbb{P}$!
 
 We start with a picture of them from twitter:
 
@@ -7,22 +7,22 @@ We start with a picture of them from twitter:
 
 and explore their properties.
 
-First of all I'm assuming that the pleccative number line is closed under addition and multiplication- the twitter picture (extrapolated to infinity) containes every element of $\mathbb{P}$. (If you make a different choice and allow copouts like $1 + \imath 1$
-not equal to $n$, $-n$ or  $\imath n$ for any $n \in \mathbb N$ you just get the complex plane with special names for $e^{i\pi / 3}$ and $e^ {2i \pi / 3}$ which is adequately explored all over youtube)
+First of all I'm assuming that the Pleccative number line is closed under addition and multiplication- the twitter picture (extrapolated to infinity) containes every element of $\mathbb{P}$. (If you make a different choice and allow copouts like $1 + \imath 1$
+not equal to $n$, $-n$ or  $\imath n$ for any $n \in \mathbb N$ you just get the complex plane with special names for $e^{i\pi / 3}$ and $e^ {2i \pi / 3}$ which is adequately explored all over [youtube](https://www.youtube.com/shorts/RP6hlKQOuzw)
 
 Second, I want the positive ray to be isomorphic to the natural numbers under addition and multiplication, I want 0 to be the additive identity, and 1 to be the multiplicative identity. 
 
-Typically in these explorations addition is tackled first, but I'm actually going to start with multiplication since it has fewer hard choices. Just like multplication of the positive and negative numbers, or multplication of complex numbers, I'm going to split the pleccatives into magnitude (which multiplies as natural numbers) and sign (which multiplies like the group with 3 elements). There is no problem- $2 \times 2 = 4$, $-1 \times -1 = \imath 1$, $0 \times \imath 69 = 0$. We get associativity, identity, and commutivity just from being the product of a group and a commutative monoid.
+Typically in these explorations addition is tackled first, but I'm actually going to start with multiplication since it has fewer hard choices. Just like multiplication of the positive and negative numbers, or multiplication of complex numbers, I'm going to split the Pleccatives into magnitude (which multiplies as natural numbers) and sign (which multiplies like the group with 3 elements). There is no problem- $2 \times 2 \to 4$, $-1 \times -1 \to \imath 1$, $0 \times \imath 69 \to 0$. We get associativity, identity, and commutivity just from being the product of a group and a commutative monoid.
 
-Addition is a bit funkier. Adding numbers of the same sign is tightly restricted by multiplication: if $2 \times \imath 4 = \imath 8$, then of course $\imath 4 + \imath 4 = \imath 8$.  For different signs of equal magnitude, I chose cancellation like different signed integers. $1 + -1 = 0, 1 + \imath 1 = 0, \text{and} -1 + \imath 1 = 0$. What this loses is associativity
+Addition is a bit funkier. Adding numbers of the same sign is tightly restricted by multiplication: if $2 \times \imath 4 \to \imath 8$, then of course $\imath 4 + \imath 4 \to \imath 8$.  For different signs of equal magnitude, I chose cancellation like different signed integers. $1 + -1 \to 0, 1 + \imath 1 \to 0, \text{and} -1 + \imath 1 \to 0$. What this loses is associativity
  
 $$(1 + \imath 1) + -1 \neq 1 + (\imath 1 + -1)$$
 
 We have a ring like structure *(a rong?)* but where ring-likes such as octonions that are associative in addition but not multiplication are pretty common, ringlikes that are associative in multiplication but not addition are pretty alien.
 
-This is enough to set out a well defined grammar of pleccatives. 
+This is enough to set out a well defined set of rules for the Pleccatives. 
 
-Let N stand in for any positive integer, then A plecative expression is a literal plecative $0$, $N$, $-N$, or $\imath N$, or $(e_1 + e_2)$ or $(e_1 \times e_2)$ where $e_1, e_2$ are plecative expressions. Any plecative expression can be reduced to a plecative number by  recursive evaluation and there's only one order to do so (essentially)
+Let N stand in for any positive integer, then a Pleccative expression is a literal Pleccative $0$, $N$, $-N$, or $\imath N$, or $(e_1 + e_2)$ or $(e_1 \times e_2)$ where $e_1, e_2$ are Pleccative expressions. Any Pleccative expression can be reduced to a Pleccative number by  recursive evaluation and there's only one order to do so (essentially)
 
 $$
 \begin{aligned}
@@ -40,14 +40,16 @@ $$
 \end{aligned}
 $$
 
-so equality of plecative expressions can be checked by just evaluating them. We can do algebra: if $e_1 = e_2$ then $\exists\, x \in \mathbb{P}$ s.t. $e_1 \to x$ and $e_2 \to x$
+so equality of Pleccative expressions can be checked by just evaluating them. We can do algebra: if $e_1 = e_2$ then $\exists\, x \in \mathbb{P}$ s.t. $e_1 \to x$ and $e_2 \to x$
 
-therefore $e_2 \times y \Rightarrow x \times y$ and $e_1 \Rightarrow x \times y$ [sic] so $e_1 \times y = e_2 \times y$
+therefore $e_1 \times y \Rightarrow x \times y$ and $e_2 \Rightarrow x \times y$ so $e_1 \times y = e_2 \times y$
+
+and finally I can stop writing $\to$ and just $=$ freely.
 
 
-Skill gate for the author: prove or disprove that multiplication distributes
+I'd like to prove at least one property nicely: multiplication distributes
 
-stated clearly, $\forall\, a, b, c \in \mathbb{P}$
+Stated clearly, $\forall\, a, b, c \in \mathbb{P}$
 
 $$a \times (b + c) = (a \times b) + (a \times c)$$
 
@@ -55,14 +57,43 @@ to get a vibe, let's check $a = 1,\ b = -2,\ c = 13$
 
 $$1 \times (-2 + 13) = 11; \quad (1 \times -2) + (1 \times 13) = 11$$
 
-obviously true if $a = 1$
 
-actually, obviously true if $a$ is $+N$ or $0$
+**lemma:** $N \in \mathbb{N}$, i.e. positive then 
+ $N \times (a + b) = N \times a + N \times b$
 
-proof: if $b$ and $c$ have same
+proof:
 
+case $a, b$ same sign:
 
-Properties to prove: addition is commutative, multiplication distributes, multiplicative and additive identities are unique, additive inverses are _not_ unique. 
+then by inspection both sides have that sign, and both sides have magnitude $N(|a| + |b|)$ 
+
+case $a, b$ different sign:
+
+wlog assume $|a| > |b|$
+
+by inspection both sides have sign of $a$ and magnitude
+
+$$N (|a| - |b|)$$
+
+**lemma:** $\imath 1 \times (a + b) = \imath 1 \times a + \imath 1 \times b$
+
+proof: by inspection both sides have same magnitude.
+
+let $q$ be the sign of the larger of $a$ or $b$.
+
+both sides have sign $\imath 1 \times q$
+
+**lemma:** $-1 \times (a + b) = -1 \times a + -1 \times b$
+
+proof: likewise
+
+**proof:** distributive: 
+
+in $a \times (b + c)$
+
+break $a$ into sign then magnitude, then use lemmas and associativity of multiplication
+
+I leave to the reader / assert that it is trivial to prove that: addition is commutative, multiplicative and additive identities are unique, additive inverses are _not_ unique. 
 
 If two of a, b, and c share  a sign, then (a + b) + c = a + (b + c)
 
@@ -70,10 +101,8 @@ Pleccative numbers with sqare magnitudes have unique square roots.
 
 Hang on what the heck was that last one? because that sounds like polynomials might have weird numbers of roots- a guide star for investigation
 
-Pleccative rationals?
 
-
-we can make plecative functions by putting variables into plecative expressions
+We can make plecative functions by putting variables into plecative expressions
 
 $$f(q) = 4 \times (q + 17)$$
 
@@ -243,5 +272,6 @@ i2.4142217756143336
 Well, that's $\imath(1 + \sqrt(2))$. Mad world.
 
 
-
+I argued earlier that with modern LLM based OCR being cheaper than water, it would be possible to blog on pen and paper and then scan it in and post with some editting. That is what I've done here, 
+but the nagging question is whether this would be destructive to both the thought process and reader experience, as blogging by chatting with an LLM is super destructive to both. While notebook-blogging this, I had a much easier time focussing as expected: however, during the OCR step Claude did catch a typo in the distributive property proof (on paper I wrote $|a| + |b|$ when I meant $N \times (|a| + |b|)$ ). I suspect that if I learned to expect this sort of catch, I could get lazier in thought? Seems harmless but these are paranoid times. The OCR chatlog is here if you want to pry. [lonk](https://claude.ai/share/4029292c-8f64-45fc-a94a-476a58ce8051)
 
