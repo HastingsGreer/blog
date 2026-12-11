@@ -276,6 +276,7 @@ i2.4142217756143336
 
 Well, that's $\imath(1 + \sqrt(2))$. Mad world.
 
+Information about LLM usage:
 
 I argued earlier that with modern LLM based OCR being cheaper than water, it would be possible to blog on pen and paper and then scan it in and post with some editting. That is what I've done here, 
 but the nagging question is whether this would be destructive to both the thought process and reader experience, as blogging by chatting with an LLM is super destructive to both. While notebook-blogging this, I had a much easier time focussing as expected: however, during the OCR step Claude did catch a typo in the distributive property proof (on paper I wrote $|a| + |b|$ when I meant $N \times (|a| + |b|)$ ). I suspect that if I learned to expect this sort of catch, I could get lazier in thought? Seems harmless but these are paranoid times. The OCR chatlog is here if you want to pry. [lonk](https://claude.ai/share/4029292c-8f64-45fc-a94a-476a58ce8051)
