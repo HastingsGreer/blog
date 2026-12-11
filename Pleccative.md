@@ -1,3 +1,8 @@
+@def title = "Pleccatives"
+@def rss = "Pleccatives"
+@def rss_title = "Pleccatives"
+@def rss_pubdate = Date(2026, 12, 11)
+
 Hey, lets do the Pleccative numbers $\mathbb{P}$!
 
 We start with a picture of them from twitter:
